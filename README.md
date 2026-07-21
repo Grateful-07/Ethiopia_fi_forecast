@@ -1,18 +1,10 @@
-Here is a clean, comprehensive **README.md** structured for your entire project, covering **Tasks 1 through 5**. You can replace or update your root `README.md` file with this version.
 
----
-
-```markdown
 # 🇪🇹 Ethiopia Financial Inclusion & Digital Payments Analytics (2011–2027)
 
 A data science and policy modeling project analyzing Ethiopia's financial inclusion trajectory, key regulatory/fintech drivers (telebirr, M-Pesa, Fayda ID), and forecasting access and digital payment usage targets through 2027.
 
----
-
 ## 📌 Executive Summary
 This project evaluates demand-side (Global Findex) and supply-side financial data for Ethiopia. It quantitatively maps major national events—such as telecom sector liberalization, mobile money launches, and biometric ID rollouts—to indicator growth, backtests event-impact models, and provides interactive scenario forecasts for decision-makers.
-
----
 
 ## 🚀 Quick Start & Installation
 
@@ -38,8 +30,6 @@ streamlit run dashboard/app.py
 
 ```
 
----
-
 ## 📂 Repository Structure
 
 ```text
@@ -62,9 +52,6 @@ streamlit run dashboard/app.py
 ├── requirements.txt
 └── README.md
 
-```
-
----
 
 ## 📑 Tasks Breakdown & Key Findings
 
@@ -76,11 +63,9 @@ streamlit run dashboard/app.py
 * **Gender Gap:** A persistent 15-percentage-point account ownership gap remains between men and women in rural regions.
 * **Crossover Event:** Mobile money P2P transaction volume surpassed traditional ATM cash withdrawals between 2021 and 2024.
 
-
-
 ---
 
-### Task 2: Data Preprocessing & Event Logging
+ Task 2: Data Preprocessing & Event Logging
 
 * **Objective:** Construct a structured database of national reform events (`events_data.csv`) and link them to macro financial indicators (`impact_links.csv`).
 * **Key Catalysts Tracked:**
@@ -90,12 +75,9 @@ streamlit run dashboard/app.py
 * **ET_2023_FAYDA:** Fayda Digital Biometric ID Rollout (July 2023) — e-KYC compliance optimization.
 
 
+ Task 3: Event-Impact Modeling & Validation
 
----
-
-### Task 3: Event-Impact Modeling & Validation
-
-* **Objective:** Quantify reform impacts using logistic diffusion curves and backtest against observed historical benchmarks.
+* **Objective**: Quantify reform impacts using logistic diffusion curves and backtest against observed historical benchmarks.
 * **Key Results:**
 * Built a dynamic **Event-Indicator Association Matrix** detailing magnitude, directional shift, lag (months), and decay rates.
 * Validated Telebirr's adoption curve: Simulated mobile money penetration reached **18.9%** by Dec 2024, closely matching the observed Findex benchmark (**19.4%**) with an error margin under 0.5 percentage points.
@@ -118,6 +100,8 @@ streamlit run dashboard/app.py
 * **Strategic Insight:** Reaching the national **60% financial inclusion target by 2027** is only achievable under the **Optimistic Scenario**, requiring rapid, full-scale deployment of biometric Fayda ID e-KYC and merchant QR interoperability.
 
 ---
+=======
+>>>>>>> task5
 
 ### Task 5: Interactive Streamlit Dashboard
 
@@ -129,33 +113,4 @@ streamlit run dashboard/app.py
 4. **Inclusion Projections:** Target progress tracking against the national 60% goal and structured answers to key consortium policy questions.
 
 
-
----
-
-## 🛠️ Tech Stack & Libraries
-
-* **Language:** Python 3.9+
-* **Data Manipulation:** `pandas`, `numpy`
-* **Visualization:** `plotly`, `matplotlib`, `seaborn`
-* **Web Framework:** `streamlit`
-
----
-
-## 📄 License
-
-This project is open-source and available under the [MIT License](https://www.google.com/search?q=LICENSE).
-
-```
-
----
-
-### 💡 Next Steps for Git:
-To save this README in your workspace and push it to your repository:
-
-```bash
-# Save the text into README.md
-git add README.md
-git commit -m "docs: update comprehensive project README covering tasks 1 through 5"
-git push origin task-5
-
-```
+<<<<<<< HEAD
